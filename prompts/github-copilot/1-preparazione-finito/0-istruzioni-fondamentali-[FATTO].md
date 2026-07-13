@@ -19,3 +19,4 @@
 
 ## Linguaggio del dominio
 - "wishlist" (non "lista desideri" nel codice), "carrello", "checkout", "SKU"
+- "sistema autenticazione" per il login, "token di autenticazione" per sostituire il termine JWT (JSON WEB TOKEN) o altre parole complesse

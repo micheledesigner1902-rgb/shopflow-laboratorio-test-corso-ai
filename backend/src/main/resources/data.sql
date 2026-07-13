@@ -1,3 +1,5 @@
+-- qa@example.com S3cret!
+-- admin@example.com Adm1n!
 INSERT INTO users (email, password, role) VALUES
   ('qa@example.com', '$2y$10$g1oOeRlmlKALB3394.pa7.xI9GWkqMcFXLYL4FFzGTM/MUUUBZQcK', 'CUSTOMER'),
   ('admin@example.com', '$2y$10$qygnNe1ENltuZgWoQrqkqOHehQ7RB/xlOXdkDTZLDjOjkQOzLuZ5C', 'ADMIN');
