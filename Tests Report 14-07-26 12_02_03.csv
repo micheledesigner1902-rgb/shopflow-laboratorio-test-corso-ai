@@ -1,0 +1,28 @@
+﻿Chiave;Riepilogo;Test Type;Stato;Status
+SCRUM-37;Blocco pagamento con email non valida;Cucumber;Da completare;TO DO
+SCRUM-36;Blocco pagamento con indirizzo di spedizione mancante;Cucumber;Da completare;TO DO
+SCRUM-35;Pagamento rifiutato dal provider Klarna;Cucumber;Da completare;TO DO
+SCRUM-34;Pagamento rifiutato dal provider Scalapay;Cucumber;Da completare;TO DO
+SCRUM-33;Pagamento rifiutato dal provider Stripe;Cucumber;Da completare;TO DO
+SCRUM-32;Blocco pagamento con metodo di pagamento non selezionato;Cucumber;Da completare;TO DO
+SCRUM-29;Invio comunicazioni email dopo pagamento completato;Cucumber;Da completare;TO DO
+SCRUM-28;Pagamento completato con PayPal;Cucumber;Da completare;TO DO
+SCRUM-26;Pagamento rifiutato dal provider PayPal;Cucumber;Da completare;TO DO
+SCRUM-27;Blocco conferma ordine quando l'ultimo SKU non è più disponibile;Cucumber;Da completare;TO DO
+SCRUM-31;Pagamento completato con Google Pay;Cucumber;Da completare;TO DO
+SCRUM-30;Visualizzazione prodotti presenti nel carrello;Cucumber;Da completare;TO DO
+SCRUM-25;Pagamento completato con Klarna;Cucumber;Da completare;TO DO
+SCRUM-24;Registrazione rifiutata con email già esistente;Cucumber;Da completare;TO DO
+SCRUM-23;Utente guest bloccato dall'uso della wishlist;Cucumber;Da completare;TO DO
+SCRUM-21;Accesso negato con email sconosciuta;Cucumber;Da completare;TO DO
+SCRUM-20;Accesso negato con email mancante;Cucumber;Da completare;TO DO
+SCRUM-22;Accesso negato con password errata;Cucumber;Da completare;TO DO
+SCRUM-18;Registrazione accettata con password al limite minimo;Cucumber;Da completare;TO DO
+SCRUM-19;Accesso tramite pagina di login con token di autenticazione;Cucumber;Da completare;TO DO
+SCRUM-13;Opening a revoked wishlist link;Cucumber;Da completare;TO DO
+SCRUM-17;Opening a non-existent wishlist link;Cucumber;Da completare;TO DO
+SCRUM-14;Viewing an empty shared wishlist;Cucumber;Da completare;TO DO
+SCRUM-16;Opening a malformed wishlist link;Cucumber;Da completare;TO DO
+SCRUM-15;Adding and removing a product from the wishlist as an authenticated customer;Cucumber;Da completare;TO DO
+SCRUM-11;Attempt to modify the wishlist as an unauthenticated user;Cucumber;Da completare;TO DO
+SCRUM-12;Read-only viewing of a shared wishlist;Cucumber;Da completare;TO DO
