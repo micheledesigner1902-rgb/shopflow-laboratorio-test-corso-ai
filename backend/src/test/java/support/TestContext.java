@@ -1,0 +1,21 @@
+package support;
+
+import java.util.Map;
+import java.util.concurrent.ConcurrentHashMap;
+
+public class TestContext {
+
+  private final Map<String, Object> values = new ConcurrentHashMap<>();
+
+  public void put(String key, Object value) {
+    values.put(key, value);
+  }
+
+  public Object get(String key) {
+    return values.get(key);
+  }
+
+  public void clear() {
+    values.clear();
+  }
+}
